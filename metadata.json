@@ -1,0 +1,8 @@
+{
+  "name": "Siteworks",
+  "description": "Autonomous website builder, 3-5s hero video studio, Companies House no-website prospecting, AI email and voice outreach agent, and management-only sales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
